@@ -4,7 +4,7 @@
 	"version": "${version}",
 	"name": "Trelium",
 	"description": "A lightweight, independent Minecraft performance mod.",
-	"authors": ["ahmed422p"],
+	"authors": ["ahmed422"],
 	"license": "MIT",
 	"environment": "*",
 	"entrypoints": {
