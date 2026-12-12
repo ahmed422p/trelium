@@ -1,0 +1,19 @@
+{
+	"schemaVersion": 1,
+	"id": "trelium",
+	"version": "${version}",
+	"name": "Trelium",
+	"description": "A lightweight, independent Minecraft performance mod.",
+	"authors": ["ahmed422p"],
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["com.trelium.Trelium"],
+		"client": ["com.trelium.TreliumClient"]
+	},
+	"depends": {
+		"fabricloader": ">=${loader_version}",
+		"minecraft": "~1.21.8",
+		"java": ">=21"
+	}
+}
