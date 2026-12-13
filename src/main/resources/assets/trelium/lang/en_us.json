@@ -1,4 +1,9 @@
 {
 	"trelium.name": "Trelium",
-	"trelium.started": "Trelium performance mod started"
+	"trelium.started": "Trelium performance mod started",
+	"trelium.video_settings": "Trelium Video Settings",
+	"trelium.video_settings.rendering": "World Rendering",
+	"trelium.video_settings.fog_on": "Remove fog: OFF",
+	"trelium.video_settings.fog_off": "Remove fog: ON",
+	"trelium.video_settings.fog_description": "Disables fog effects in the world."
 }

@@ -10,6 +10,7 @@ public final class TreliumConfig {
 	public boolean lowMemoryMode = false;
 	public boolean preserveBatteryLife = false;
 	public boolean experimentalIntelOptimizations = true;
+	public boolean removeFog = false;
 
 	public TreliumConfig normalized() {
 		particleMultiplier = Math.max(25, Math.min(100, particleMultiplier));

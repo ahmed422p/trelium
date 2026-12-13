@@ -1,0 +1,12 @@
+{
+	"required": true,
+	"package": "com.trelium.mixin.client",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"DebugScreenOverlayMixin",
+		"KeyboardHandlerMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
