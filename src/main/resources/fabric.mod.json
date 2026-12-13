@@ -11,6 +11,9 @@
 		"main": ["com.trelium.Trelium"],
 		"client": ["com.trelium.TreliumClient"]
 	},
+	"mixins": [
+		"trelium.mixins.json"
+	],
 	"depends": {
 		"fabricloader": ">=${loader_version}",
 		"minecraft": "~1.21.8",
